@@ -91,7 +91,7 @@ Sorting_Visualizer/
 
 ## 🌐 Live Demo
 
-🔗 [https://kethantummala.github.io/Sorting_Visualizer/](https://)
+🔗 [https://sorting-visualizer-tan-one.vercel.app/]([https://](https://sorting-visualizer-tan-one.vercel.app/))
 
 ---
 
