@@ -91,7 +91,7 @@ Sorting_Visualizer/
 
 ## 🌐 Live Demo
 
-🔗 [https://sorting-visualizer-tan-one.vercel.app/]([https://](https://sorting-visualizer-tan-one.vercel.app/))
+🔗 [Live App on Vercel](https://sorting-visualizer-tan-one.vercel.app/)
 
 ---
 
